@@ -181,14 +181,23 @@ http://localhost:8080
 
 ## Screenshots
 
-The following screenshots document the successful Jenkins CI/CD pipeline execution:
+### 1. Jenkins Pipeline Success
+![Jenkins Pipeline Success](screenshots/07-Jenkins-Pipeline-Success.png)
 
-1. **Jenkins Pipeline Success** – `07-Jenkins-Pipeline-Success.png`
-2. **Jenkins Console Output** – `08-Jenkins-Console-Output.png`
-3. **Jenkinsfile Pipeline Stages** – `09-Jenkinsfile-Stages.png`
-4. **Docker Container Running** – `10-Docker-Container-Running.png`
-5. **Application Deployed** – `11-Application-Deployed.png`
-6. **Jenkins Poll SCM Configuration** – `12-Jenkins-Poll-SCM.png`
+### 2. Jenkins Console Output
+![Jenkins Console Output](screenshots/08-Jenkins-Console-Output.png)
+
+### 3. Jenkinsfile Pipeline Stages
+![Jenkinsfile Pipeline Stages](screenshots/09-Jenkinsfile-Stages.png)
+
+### 4. Docker Container Running
+![Docker Container Running](screenshots/10-Docker-Container-Running.png)
+
+### 5. Application Deployed
+![Application Deployed](screenshots/11-Application-Deployed.png)
+
+### 6. Jenkins Poll SCM Configuration
+![Jenkins Poll SCM Configuration](screenshots/12-Jenkins-Poll-SCM.png)
 
 All screenshots are available in the `screenshots/` directory.
 
