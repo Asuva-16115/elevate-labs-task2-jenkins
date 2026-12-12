@@ -9,10 +9,10 @@ pipeline {
         }
 
         stage('Test') {
-            steps {
-                sh 'docker run --rm -v "$WORKSPACE:/app" -w /app node:24-alpine sh -c "npm install && npm test"'
-            }
-        }
+    steps {
+        sh 'docker run --rm elevate-task2 npm test'
+    }
+}
 
         stage('Deploy') {
             steps {
