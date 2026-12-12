@@ -179,16 +179,18 @@ http://localhost:8080
 
 [Elevate Labs Task 2 – Jenkins CI/CD](https://github.com/Asuva-16115/elevate-labs-task2-jenkins)
 
-## Project Screenshots
+## Screenshots
 
-Screenshots demonstrating the following implementation stages are included in the `screenshots/` directory:
+The following screenshots document the successful Jenkins CI/CD pipeline execution:
 
-- Jenkins dashboard and pipeline configuration.
-- Successful Jenkins pipeline execution.
-- Docker image creation.
-- Successful application testing.
-- Running Docker container.
-- Application deployment.
+1. **Jenkins Pipeline Success** – `07-Jenkins-Pipeline-Success.png`
+2. **Jenkins Console Output** – `08-Jenkins-Console-Output.png`
+3. **Jenkinsfile Pipeline Stages** – `09-Jenkinsfile-Stages.png`
+4. **Docker Container Running** – `10-Docker-Container-Running.png`
+5. **Application Deployed** – `11-Application-Deployed.png`
+6. **Jenkins Poll SCM Configuration** – `12-Jenkins-Poll-SCM.png`
+
+All screenshots are available in the `screenshots/` directory.
 
 ## Project Outcome
 
