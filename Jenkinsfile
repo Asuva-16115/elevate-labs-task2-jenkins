@@ -2,12 +2,6 @@ pipeline {
     agent any
 
     stages {
-        stage('Checkout') {
-            steps {
-                checkout scm
-            }
-        }
-
         stage('Build') {
             steps {
                 sh 'docker build -t elevate-task2 .'
@@ -16,14 +10,14 @@ pipeline {
 
         stage('Test') {
             steps {
-                sh 'npm install'
-                sh 'npm test'
+                sh 'docker run --rm -v "$WORKSPACE:/app" -w /app node:24-alpine sh -c "npm install && npm test"'
             }
         }
 
         stage('Deploy') {
             steps {
-                sh 'docker run -d --name elevate-task2-app -p 3001:3000 elevate-task2 || docker start elevate-task2-app'
+                sh 'docker rm -f elevate-task2-app || true'
+                sh 'docker run -d --name elevate-task2-app -p 3001:3000 elevate-task2'
             }
         }
     }
